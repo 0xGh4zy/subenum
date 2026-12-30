@@ -85,3 +85,7 @@ You can also DM me on [LinkedIn](https://www.linkedin.com/in/youssef-wael-mohame
 ## Disclaimer
 
 Only scan domains you own or have permission to test.
+
+## License
+
+[MIT](LICENSE)
