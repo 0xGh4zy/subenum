@@ -76,6 +76,12 @@ Each domain gets its own folder, `<output>/<domain>/`:
 - **chaos:** set `PDCP_API_KEY` or `CHAOS_KEY`, or use `~/.pdcp/credentials.yaml`
 - **subfinder:** `~/.config/subfinder/provider-config.yaml`
 
+## Contributing
+
+Contributions are welcome! Found a bug, or want to add a new source? Open an issue or a pull request.
+
+You can also DM me on [LinkedIn](https://www.linkedin.com/in/youssef-wael-mohamed/) :)
+
 ## Disclaimer
 
 Only scan domains you own or have permission to test.
