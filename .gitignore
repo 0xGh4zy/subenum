@@ -1,0 +1,8 @@
+# scan output
+subenum_results/
+results/
+all_alive.txt
+scope.txt
+
+*.bak
+.env
